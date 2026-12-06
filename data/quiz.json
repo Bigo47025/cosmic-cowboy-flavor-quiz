@@ -1,0 +1,79 @@
+{
+  "title": "Which Cosmic Cowboy jar are you?",
+  "questions": [
+    {
+      "id": "morning",
+      "q": "It's sunrise on the ranch. What's on your plate?",
+      "options": [
+        { "label": "🥐 Tall, flaky biscuits with gravy", "w": { "buttermilk-biscuits": 3, "country-gravy": 3 } },
+        { "label": "🥞 A big fluffy pancake stack", "w": { "buttermilk-pancake": 3, "homestyle-pancake": 3 } },
+        { "label": "🌽 Coffee and a warm cornbread muffin", "w": { "cornbread": 4, "buttermilk-biscuits": 1 } },
+        { "label": "🍲 Last night's leftovers, no shame", "w": { "sloppy-joe": 2, "creamy-garlic-pasta": 2, "cream-of-everything": 1 } }
+      ]
+    },
+    {
+      "id": "campfire",
+      "q": "Pick a campfire flavor.",
+      "options": [
+        { "label": "🧈 Peppery and creamy", "w": { "country-gravy": 4, "chicken-gravy": 2 } },
+        { "label": "🔥 Smoky-sweet with a little kick", "w": { "sloppy-joe": 4, "beef-bouillon": 1 } },
+        { "label": "🧄 Garlicky and rich", "w": { "creamy-garlic-pasta": 4, "cream-of-everything": 2 } },
+        { "label": "🥩 Deep and savory", "w": { "beef-bouillon": 4, "chicken-style-bouillon": 1 } },
+        { "label": "🌿 Warm and herby", "w": { "chicken-style-bouillon": 3, "chicken-gravy": 2, "cream-of-everything": 1 } },
+        { "label": "🍋 Tangy and bright", "w": { "buttermilk-pancake": 3, "buttermilk-biscuits": 2, "sloppy-joe": 1 } }
+      ]
+    },
+    {
+      "id": "time",
+      "q": "How much time do you have to cook?",
+      "options": [
+        { "label": "⏱️ 15 minutes, tops", "w": { "sloppy-joe": 2, "creamy-garlic-pasta": 3, "homestyle-pancake": 1, "country-gravy": 1, "chicken-gravy": 1 } },
+        { "label": "🕐 A relaxed hour", "w": { "cornbread": 2, "buttermilk-biscuits": 2, "cream-of-everything": 2, "buttermilk-pancake": 1 } },
+        { "label": "🌄 All afternoon, the pot's going", "w": { "beef-bouillon": 3, "chicken-style-bouillon": 3, "cream-of-everything": 2 } }
+      ]
+    },
+    {
+      "id": "table",
+      "q": "Who's at your table tonight?",
+      "options": [
+        { "label": "🙋 Just me and a good book", "w": { "chicken-style-bouillon": 2, "creamy-garlic-pasta": 1, "buttermilk-pancake": 1 } },
+        { "label": "🏡 The whole family", "w": { "sloppy-joe": 2, "creamy-garlic-pasta": 2, "cream-of-everything": 2, "chicken-gravy": 1 } },
+        { "label": "🎉 A hungry crowd", "w": { "cornbread": 3, "buttermilk-biscuits": 2, "country-gravy": 2, "sloppy-joe": 1 } }
+      ]
+    },
+    {
+      "id": "sky",
+      "q": "Pick your sky.",
+      "options": [
+        { "label": "🌅 Sunrise orange", "w": { "buttermilk-biscuits": 2, "buttermilk-pancake": 2, "homestyle-pancake": 2, "country-gravy": 1 } },
+        { "label": "🌇 Golden dusk", "w": { "cornbread": 3, "sloppy-joe": 2, "chicken-gravy": 1 } },
+        { "label": "🌌 Starry midnight", "w": { "creamy-garlic-pasta": 3, "beef-bouillon": 2 } },
+        { "label": "⛈️ Thunderstorm outside", "w": { "chicken-style-bouillon": 3, "cream-of-everything": 3, "beef-bouillon": 1 } }
+      ]
+    },
+    {
+      "id": "mood",
+      "q": "What's your comfort-food mood?",
+      "options": [
+        { "label": "🧦 Cozy sweater and a warm bowl", "w": { "cream-of-everything": 3, "chicken-style-bouillon": 2, "chicken-gravy": 1 } },
+        { "label": "🍽️ Potluck hero", "w": { "cornbread": 3, "sloppy-joe": 2, "buttermilk-biscuits": 1 } },
+        { "label": "🍯 Sweet tooth", "w": { "homestyle-pancake": 3, "buttermilk-pancake": 2, "cornbread": 1 } },
+        { "label": "🕯️ Date-night fancy-ish", "w": { "creamy-garlic-pasta": 3, "beef-bouillon": 1, "cream-of-everything": 1 } },
+        { "label": "🍗 Sunday supper classic", "w": { "chicken-gravy": 3, "country-gravy": 2, "buttermilk-biscuits": 1 } }
+      ]
+    }
+  ],
+  "results": {
+    "buttermilk-biscuits": { "title": "The Sunrise Rancher", "blurb": "You're up early, you like things warm and buttery, and nobody leaves your table hungry. Tall, flaky biscuits are your signature.", "pairWith": "country-gravy", "try": "Fold in some grated cheese or herbs for a twist (a tip)." },
+    "country-gravy": { "title": "The Biscuit Wrangler", "blurb": "Peppery, creamy and always ready to smother something delicious. You're the one who makes breakfast feel like a hug.", "pairWith": "buttermilk-biscuits", "try": "Stir in cooked sausage crumbles for classic sausage gravy (a tip)." },
+    "chicken-gravy": { "title": "The Sunday Supper Sheriff", "blurb": "Mashed potatoes, a golden bird and gravy by the ladle. You keep the whole table in line with comfort food.", "pairWith": "buttermilk-biscuits", "try": "Spoon it over mashed potatoes or fried chicken (a tip)." },
+    "cornbread": { "title": "The Chili Night Champion", "blurb": "Golden, slightly sweet and loved by the crowd. You bring the side dish that steals the show.", "pairWith": "beef-bouillon", "try": "Bake it in a hot skillet for crispy edges (a tip)." },
+    "buttermilk-pancake": { "title": "The Saturday Stack Boss", "blurb": "You like a tangy, tender, thick stack and a slow weekend morning. The griddle is your happy place.", "pairWith": "homestyle-pancake", "try": "Add blueberries or chocolate chips after you pour (a tip)." },
+    "homestyle-pancake": { "title": "The Griddle Gunslinger", "blurb": "Simple, fluffy and golden at the edges. You like classic done right, with just a little sweetness.", "pairWith": "buttermilk-pancake", "try": "Rest the batter for a few minutes, as the label says, for the fluffiest stack." },
+    "cream-of-everything": { "title": "The Casserole Captain", "blurb": "You turn pantry staples into a cozy dinner the whole family asks for again. Garlic, onion and herbs are your language.", "pairWith": "chicken-style-bouillon", "try": "Use it anywhere a recipe calls for a can of cream soup." },
+    "chicken-style-bouillon": { "title": "The Cozy Soup Sage", "blurb": "Warm, herby and wise. You know a good broth makes everything better, from soup to rice to a rainy-day skillet supper.", "pairWith": "cream-of-everything", "try": "Stir 1 Tbsp into 1 cup of hot water for a quick cup of broth." },
+    "beef-bouillon": { "title": "The Trail Boss of Flavor", "blurb": "Deep, rich and hearty. You like a slow pot, a long afternoon and a stew that tastes like it simmered all day.", "pairWith": "cornbread", "try": "Stir 1 tsp into 1 cup of hot water, then add more to taste." },
+    "sloppy-joe": { "title": "The Weeknight Wrangler", "blurb": "Fast, savory and a little sweet. You can feed a hungry family in under 30 minutes and still be the hero.", "pairWith": "cornbread", "try": "Use 4 Tbsp of mix per pound of meat, as the label says." },
+    "creamy-garlic-pasta": { "title": "The Moonlight Pasta Poet", "blurb": "Creamy, garlicky and just a little fancy. You turn a weeknight into a night worth lighting a candle for.", "pairWith": "cream-of-everything", "try": "Stir in the Parmesan off the heat, as the label says." }
+  }
+}

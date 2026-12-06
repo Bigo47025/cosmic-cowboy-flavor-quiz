@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cosmic Cowboy Flavor Quiz: Which jar are you?</title>
+<meta name="description" content="Six quick questions to find the Cosmic Cowboy dry-mix jar that matches your taste, with a shareable result card.">
+<meta name="theme-color" content="#0b1230">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <img class="logo" src="assets/logo.png" alt="Cosmic Cowboy logo: a cowboy on a cow under a UFO">
+    <p class="eyebrow">Cosmic Cowboy · Homestead Goods</p>
+    <h1>Which jar are you?</h1>
+    <p class="lede">Six quick questions. We'll match you to a Cosmic Cowboy dry-mix jar and give you a result card to share.</p>
+  </header>
+  <main>
+    <section id="start" class="card gold" style="text-align:center">
+      <p style="margin-top:0">Pick the answer that feels most like you. There are no wrong answers, only tasty ones.</p>
+      <button class="btn" id="startBtn" type="button">Start the quiz</button>
+    </section>
+
+    <section id="quiz" class="card qwrap hidden" aria-live="polite">
+      <div class="row" style="justify-content:space-between">
+        <span class="qnum" id="qnum"></span>
+        <button class="btn ghost" id="backBtn" type="button" style="min-height:38px;padding:6px 12px">← Back</button>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" id="pg"><i id="pgBar"></i></div>
+      <h2 id="qtext" tabindex="-1"></h2>
+      <div class="opts" id="opts"></div>
+    </section>
+
+    <section id="result" class="hidden" aria-live="polite">
+      <div class="card gold result-hero" id="resultHero"></div>
+      <div class="card no-print">
+        <h3>Your result card</h3>
+        <canvas id="cardCanvas" class="preview" aria-label="Preview of your result card"></canvas>
+        <div class="row center">
+          <button class="btn" id="shareBtn" type="button">📤 Share</button>
+          <button class="btn ghost" id="dlBtn" type="button">⬇️ Download image</button>
+          <button class="btn ghost" id="copyBtn" type="button">📋 Copy as text</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>How your answers added up</h3>
+        <div id="bars"></div>
+        <p class="small muted">Each answer gives points to the jars it fits. The jar with the most points wins. Ties go to the first jar in the list.</p>
+        <details><summary>Jar facts</summary><div id="facts" class="small"></div></details>
+      </div>
+      <div class="row center"><button class="btn orange" id="retake" type="button">↻ Take it again</button></div>
+    </section>
+  </main>
+  <footer>
+    <p>Just for fun. Jar names, ingredients and label directions come from the jar labels, and the label is always the final word. Ask about allergens before you serve or gift anything.</p>
+    <p>Cosmic Cowboy · Homestead Goods · Pickup in Greendale, Indiana · <a href="https://bigo47025.github.io/cosmic-cowboy/">Visit the Cosmic Cowboy page</a></p>
+  </footer>
+</div>
+<script src="js/common.js"></script>
+<script src="js/quiz-core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "cosmic-cowboy-flavor-quiz",
+  "version": "1.0.0",
+  "description": "A six-question quiz that matches you to a Cosmic Cowboy dry-mix jar, with a shareable result card.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/quiz.test.js",
+    "test:browser": "node tests/browser.test.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}
