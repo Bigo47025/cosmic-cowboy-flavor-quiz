@@ -1,5 +1,5 @@
 const test = require('node:test'), assert = require('node:assert/strict');
-const Q = require('../js/quiz-core.js'), quiz = require('../data/quiz.json'), products = require('../data/products.json');
+const Q = require('../assets/js/quiz-core.js'), quiz = require('../data/quiz.json'), products = require('../data/products.json');
 const ids = products.jars.map(j => j.id);
 
 test('every jar in the quiz exists in the product data', () => {
